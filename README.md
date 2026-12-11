@@ -183,6 +183,7 @@
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Raj945570/Leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Raj945570/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Raj945570/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Raj945570/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
@@ -227,6 +228,7 @@
 | [0392-is-subsequence](https://github.com/Raj945570/Leetcode/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Raj945570/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Raj945570/Leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3983-subsequence-after-one-replacement](https://github.com/Raj945570/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
